@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Adotar Marau | Faça uma doação</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+background:
+linear-gradient(180deg,#FFF7EF 0%,#FFFFFF 100%);
+
+color:#474747;
+
+}
+
+.container{
+
+max-width:700px;
+
+margin:auto;
+
+padding:40px 25px 70px;
+
+}
+
+.logo{
+
+display:block;
+
+width:210px;
+
+margin:auto;
+
+margin-bottom:25px;
+
+}
+
+.card{
+
+background:white;
+
+border-radius:28px;
+
+padding:45px;
+
+box-shadow:
+0 18px 50px rgba(0,0,0,.08);
+
+}
+
+h1{
+
+font-size:42px;
+
+text-align:center;
+
+color:#EB7A1C;
+
+line-height:1.15;
+
+margin-bottom:18px;
+
+}
+
+.sub{
+
+text-align:center;
+
+font-size:18px;
+
+color:#666;
+
+line-height:1.7;
+
+margin-bottom:35px;
+
+}
+
+.qr{
+
+display:block;
+
+width:280px;
+
+margin:auto;
+
+margin-bottom:30px;
+
+border-radius:18px;
+
+}
+
+.pixbox{
+
+background:#FFF6EE;
+
+border:2px solid #FFD8B5;
+
+padding:18px;
+
+border-radius:14px;
+
+text-align:center;
+
+font-weight:600;
+
+font-size:17px;
+
+color:#A5530A;
+
+word-break:break-word;
+
+margin-bottom:18px;
+
+}
+
+.copy{
+
+width:100%;
+
+padding:18px;
+
+font-family:'Poppins',sans-serif;
+
+font-size:17px;
+
+font-weight:600;
+
+background:#EB7A1C;
+
+color:white;
+
+border:none;
+
+border-radius:14px;
+
+cursor:pointer;
+
+transition:.25s;
+
+}
+
+.copy:hover{
+
+transform:translateY(-2px);
+
+background:#D86D14;
+
+box-shadow:0 10px 25px rgba(235,122,28,.25);
+
+}
+
+.success{
+
+margin-top:15px;
+
+text-align:center;
+
+color:#1B9C4B;
+
+font-weight:600;
+
+display:none;
+
+}
+
+.section{
+
+margin-top:45px;
+
+}
+
+.section h2{
+
+font-size:28px;
+
+text-align:center;
+
+margin-bottom:25px;
+
+color:#5B3712;
+
+}
+
+.grid{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:18px;
+
+}
+
+.item{
+
+background:#FFF9F4;
+
+padding:22px;
+
+border-radius:18px;
+
+text-align:center;
+
+border:1px solid #FFE1C4;
+
+}
+
+.icon{
+
+font-size:40px;
+
+margin-bottom:10px;
+
+}
+
+.item h3{
+
+font-size:18px;
+
+margin-bottom:8px;
+
+}
+
+.item p{
+
+font-size:14px;
+
+color:#666;
+
+line-height:1.5;
+
+}
+
+footer{
+
+margin-top:50px;
+
+text-align:center;
+
+font-size:15px;
+
+color:#777;
+
+line-height:1.8;
+
+}
+
+@media(max-width:600px){
+
+.card{
+
+padding:28px;
+
+}
+
+h1{
+
+font-size:33px;
+
+}
+
+.grid{
+
+grid-template-columns:1fr;
+
+}
+
+.qr{
+
+width:240px;
+
+}
+
+.logo{
+
+width:180px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="logo.jpg" class="logo">
+
+<div class="card">
+
+<h1>Ajude a transformar vidas.</h1>
+
+<p class="sub">
+
+Cada contribuição ajuda a oferecer alimentação,
+medicamentos, castrações, atendimento veterinário
+e uma nova oportunidade para cães e gatos resgatados.
+
+</p>
+
+<img src="qrcode.jpeg" class="qr">
+
+<div class="pixbox" id="pix">
+
+63.699.112/0001-50
+
+</div>
+
+<button class="copy" onclick="copiarPix()">
+
+Copiar chave Pix
+
+</button>
+
+<div class="success" id="ok">
+
+✅ Chave Pix copiada!
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>❤️ Sua doação ajuda em</h2>
+
+<div class="grid">
+
+<div class="item">
+
+<div class="icon">🐶</div>
+
+<h3>Alimentação</h3>
+
+<p>Ração e alimentação para animais resgatados.</p>
+
+</div>
+
+<div class="item">
+
+<div class="icon">💊</div>
+
+<h3>Medicamentos</h3>
+
+<p>Tratamentos e recuperação dos animais.</p>
+
+</div>
+
+<div class="item">
+
+<div class="icon">🩺</div>
+
+<h3>Atendimento veterinário</h3>
+
+<p>Consultas, exames, cirurgias e castrações.</p>
+
+</div>
+
+<div class="item">
+
+<div class="icon">🏡</div>
+
+<h3>Novos lares</h3>
+
+<p>Preparação dos animais para adoção responsável.</p>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<strong>Adotar Marau</strong><br>
+
+Unidos contra os maus-tratos aos animais.
+
+</footer>
+
+</div>
+
+<script>
+
+function copiarPix(){
+
+navigator.clipboard.writeText("63.699.112/0001-50");
+
+const ok=document.getElementById("ok");
+
+ok.style.display="block";
+
+setTimeout(function(){
+
+ok.style.display="none";
+
+},2500);
+
+}
+
+</script>
+
+</body>
+</html>
